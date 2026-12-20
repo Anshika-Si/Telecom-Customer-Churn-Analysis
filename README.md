@@ -26,4 +26,4 @@ The gap between A and B is worth investigating. Tenure and pricing could also ex
 
 ## Source
 
-Based on [chaharminator’s churn project and raw CSV](https://github.com/chaharminator/customer-churn-analysis) using the [IBM Telco sample](https://community.ibm.com/community/user/blogs/steven-macko/2019/07/11/telco-customer-churn-1113). This AI-assisted reproduction adds the five groups, SQL checks and a rebuilt Power BI report.
+Based on the [IBM Telco sample](https://community.ibm.com/community/user/blogs/steven-macko/2019/07/11/telco-customer-churn-1113). 
